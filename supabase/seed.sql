@@ -102,28 +102,28 @@ insert into public.movies (
   'https://www.youtube.com/watch?v=LXb3EKWsInQ', 8.5, 'now_showing'
 ),
 (
-  'avatar-3-lua-va-tro-tan',
-  'Avatar 3: Lửa Và Tro Tàn',
-  'Avatar: Fire and Ash',
-  'Gia đình Jake Sully chạm trán tộc Người Tro hiếu chiến sống tại vùng núi lửa Pandora.',
-  array['Khoa học viễn tưởng', 'Phiêu lưu', 'Hành động'],
-  'James Cameron',
-  'Sam Worthington, Zoe Saldaña, Sigourney Weaver',
-  168, '2026-12-24', 'T13', 'Tiếng Anh - Phụ đề Tiếng Việt',
-  '/posters/avatar-fire-ash.svg', '/posters/backdrop-1.svg',
-  'https://www.youtube.com/watch?v=d9MyW72ELq0', 9.4, 'coming_soon'
+  'bo-gia',
+  'Bố Già',
+  'Dad, I''m Sorry',
+  'Giữa con hẻm nhỏ Sài Gòn ồn ào, ông Ba Sang làm nghề chở hàng thuê luôn hết lòng lo cho gia đình nhưng lại vấp phải khoảng cách thế hệ với cậu con trai Quắn.',
+  array['Tâm lý', 'Gia đình', 'Hài'],
+  'Vũ Ngọc Đãng & Trấn Thành',
+  'Trấn Thành, Tuấn Trần, Ngân Chi, NSND Ngọc Giàu',
+  128, '2026-12-24', 'T13', 'Tiếng Việt - Phụ đề Tiếng Anh',
+  '/posters/bo-gia.jpg', '/posters/backdrop-2.svg',
+  'https://www.youtube.com/watch?v=jluSu8Rw6YE', 9.0, 'coming_soon'
 ),
 (
-  'conan-movie-29-mat-ma-hoa-anh-dao',
-  'Conan Movie 29: Mật Mã Hoa Anh Đào',
-  'Detective Conan: Sakura Cipher',
-  'Một mật mã cổ đại gắn liền với bảo vật hoàng gia tại Kyoto bất ngờ tái xuất.',
+  'conan-du-anh-cua-doc-nhan',
+  'Conan: Dư Ảnh Của Độc Nhãn',
+  'Detective Conan: One-Eyed Flashback',
+  'Ký ức ngủ vùi suốt 10 năm bất ngờ thức tỉnh tại vùng núi tuyết Nagano, kéo Conan và Mori vào bí ẩn vụ lở tuyết đầy nguy hiểm.',
   array['Hoạt hình', 'Trinh thám'],
-  'Nagaoka Chika',
-  'Takayama Minami, Yamaguchi Kappei',
+  'Katsuya Shigehara',
+  'Takayama Minami, Yamazaki Wakana, Koyama Rikiya',
   110, '2026-12-30', 'K', 'Tiếng Nhật - Phụ đề Tiếng Việt',
-  '/posters/conan-movie-29.svg', '/posters/backdrop-3.svg',
-  'https://www.youtube.com/watch?v=aqz-KE-bpKQ', 9.0, 'coming_soon'
+  '/posters/conan.jpg', '/posters/backdrop-3.svg',
+  'https://www.youtube.com/watch?v=aqz-KE-bpKQ', 9.1, 'coming_soon'
 )
 on conflict (slug) do nothing;
 

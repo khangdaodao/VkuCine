@@ -24,7 +24,7 @@ import {
 } from "@/lib/seed-data";
 import { formatDateKey, formatTimeVi, slugify } from "@/lib/format";
 
-const STORAGE_KEY = "vkucine_state_v4";
+const STORAGE_KEY = "vkucine_state_v5";
 
 export interface ActionResult<T = unknown> {
   ok: boolean;

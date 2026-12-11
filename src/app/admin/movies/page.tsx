@@ -17,8 +17,8 @@ const POSTER_PRESETS = [
   "/posters/venom.jpg",
   "/posters/annabelle.jpg",
   "/posters/chi-chi-em-em-3.jpg",
-  "/posters/avatar-fire-ash.svg",
-  "/posters/conan-movie-29.svg",
+  "/posters/bo-gia.jpg",
+  "/posters/conan.jpg",
 ];
 
 interface MovieFormState {
