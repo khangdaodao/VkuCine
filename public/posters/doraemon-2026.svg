@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0369A1"/>
+      <stop offset="52%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <radialGradient id="glow5" cx="50%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg5)"/>
+  <circle cx="300" cy="315" r="230" fill="url(#glow5)"/>
+  <circle cx="300" cy="315" r="120" fill="#0EA5E9" fill-opacity="0.35" stroke="#BAE6FD" stroke-width="3"/>
+  <circle cx="300" cy="350" r="85" fill="#FFFFFF" fill-opacity="0.16"/>
+  <circle cx="300" cy="405" r="22" fill="#EF4444"/>
+  <circle cx="160" cy="180" r="4" fill="#FEF08A"/>
+  <circle cx="445" cy="195" r="5" fill="#FEF08A"/>
+  <circle cx="470" cy="390" r="3" fill="#FFFFFF"/>
+  <circle cx="135" cy="380" r="3" fill="#FFFFFF"/>
+  <rect x="40" y="40" width="96" height="32" rx="6" fill="#0284C7"/>
+  <text x="88" y="61" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="1.5">VKUCINE</text>
+  <text x="300" y="655" text-anchor="middle" fill="#7DD3FC" font-family="system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="5">HOẠT HÌNH • GIA ĐÌNH</text>
+  <text x="300" y="720" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="46" font-weight="900" letter-spacing="2">DORAEMON</text>
+  <text x="300" y="768" text-anchor="middle" fill="#BAE6FD" font-family="system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="2">BẢN GIAO HƯỞNG VŨ TRỤ</text>
+  <line x1="160" y1="805" x2="440" y2="805" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="300" y="842" text-anchor="middle" fill="#A1A1AA" font-family="monospace" font-size="14" letter-spacing="3">2D LỒNG TIẾNG &amp; PHỤ ĐỀ • P</text>
+</svg>

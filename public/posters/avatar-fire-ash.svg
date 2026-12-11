@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" fill="none">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C4A6E"/>
+      <stop offset="45%" stop-color="#7C2D12"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <radialGradient id="fire7" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#FB923C" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg7)"/>
+  <circle cx="300" cy="340" r="240" fill="url(#fire7)"/>
+  <polygon points="300,175 430,450 170,450" stroke="#FDBA74" stroke-width="2.5" stroke-opacity="0.55" fill="#09090B" fill-opacity="0.35"/>
+  <rect x="40" y="40" width="96" height="32" rx="6" fill="#EA580C"/>
+  <text x="88" y="61" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="1.5">VKUCINE</text>
+  <text x="300" y="655" text-anchor="middle" fill="#FDBA74" font-family="system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="5">SẮP CHIẾU • SỬ THI</text>
+  <text x="300" y="720" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="52" font-weight="900" letter-spacing="6">AVATAR 3</text>
+  <text x="300" y="768" text-anchor="middle" fill="#FED7AA" font-family="system-ui, sans-serif" font-size="24" font-weight="600" letter-spacing="3">LỬA VÀ TRO TÀN</text>
+  <line x1="160" y1="805" x2="440" y2="805" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="300" y="842" text-anchor="middle" fill="#A1A1AA" font-family="monospace" font-size="14" letter-spacing="3">IMAX 3D • 4DX • T13</text>
+</svg>

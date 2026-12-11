@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="48%" stop-color="#431407"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <radialGradient id="sun2" cx="50%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.9"/>
+      <stop offset="40%" stop-color="#F97316" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg2)"/>
+  <circle cx="300" cy="320" r="240" fill="url(#sun2)"/>
+  <circle cx="300" cy="320" r="95" fill="#FDBA74" fill-opacity="0.22"/>
+  <path d="M0 570 Q300 480 600 570 L600 900 L0 900 Z" fill="#18181B" fill-opacity="0.88"/>
+  <path d="M180 490 Q300 380 420 490" stroke="#FDE047" stroke-width="4" stroke-opacity="0.5" fill="none"/>
+  <circle cx="240" cy="465" r="26" fill="#09090B" fill-opacity="0.8"/>
+  <circle cx="360" cy="465" r="26" fill="#09090B" fill-opacity="0.8"/>
+  <rect x="40" y="40" width="96" height="32" rx="6" fill="#F59E0B"/>
+  <text x="88" y="61" text-anchor="middle" fill="#09090B" font-family="system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="1.5">VKUCINE</text>
+  <text x="300" y="655" text-anchor="middle" fill="#FDBA74" font-family="system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="5">TÂM LÝ • GIA ĐÌNH</text>
+  <text x="300" y="722" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="52" font-weight="900" letter-spacing="2">LẬT MẶT 8</text>
+  <text x="300" y="770" text-anchor="middle" fill="#FDE68A" font-family="system-ui, sans-serif" font-size="24" font-weight="600" letter-spacing="3">VÒNG TAY NẮNG</text>
+  <line x1="160" y1="805" x2="440" y2="805" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="300" y="842" text-anchor="middle" fill="#A1A1AA" font-family="monospace" font-size="14" letter-spacing="3">2D VIỆT NAM • T13</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" fill="none">
+  <defs>
+    <linearGradient id="bd3" x1="0" y1="0" x2="1600" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#042F2E"/>
+    </linearGradient>
+    <radialGradient id="gl3" cx="72%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#EC4899" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="700" fill="url(#bd3)"/>
+  <rect width="1600" height="700" fill="url(#gl3)"/>
+  <path d="M0 530 Q500 450 1000 540 T1600 480 L1600 700 L0 700 Z" fill="#09090B" fill-opacity="0.8"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" fill="none">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#31102F"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <radialGradient id="sakura8" cx="50%" cy="35%" r="44%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg8)"/>
+  <circle cx="300" cy="325" r="230" fill="url(#sakura8)"/>
+  <circle cx="300" cy="325" r="110" stroke="#F9A8D4" stroke-width="3" stroke-opacity="0.6"/>
+  <line x1="378" y1="403" x2="450" y2="475" stroke="#F9A8D4" stroke-width="10" stroke-linecap="round"/>
+  <rect x="40" y="40" width="96" height="32" rx="6" fill="#DB2777"/>
+  <text x="88" y="61" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="1.5">VKUCINE</text>
+  <text x="300" y="655" text-anchor="middle" fill="#F9A8D4" font-family="system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="5">SẮP CHIẾU • TRINH THÁM</text>
+  <text x="300" y="720" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="44" font-weight="900" letter-spacing="2">CONAN MOVIE 29</text>
+  <text x="300" y="768" text-anchor="middle" fill="#FBCFE8" font-family="system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="2">MẬT MÃ HOA ANH ĐÀO</text>
+  <line x1="160" y1="805" x2="440" y2="805" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="300" y="842" text-anchor="middle" fill="#A1A1AA" font-family="monospace" font-size="14" letter-spacing="3">2D • IMAX • K</text>
+</svg>
